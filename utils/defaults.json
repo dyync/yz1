@@ -1,0 +1,11 @@
+{
+  "frontend": {
+    "trellis_models": [
+      "JeffreyXiang/TRELLIS-image-large",
+      "JeffreyXiang/TRELLIS-text-xlarge", 
+      "JeffreyXiang/TRELLIS-text-large",
+      "JeffreyXiang/TRELLIS-text-base"
+    ],
+    "output_formats": ["gaussian", "radiance_field", "mesh"]
+  }
+}

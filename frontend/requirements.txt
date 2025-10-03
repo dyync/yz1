@@ -1,0 +1,16 @@
+gradio
+transformers
+pandas
+redis
+huggingface_hub
+psutil
+tqdm
+datasets
+torch
+torchvision
+gitpython
+pynvml
+plotly
+pillow
+numpy
+requests
